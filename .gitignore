@@ -1,0 +1,26 @@
+# Data and models: rebuilt by the scripts, never on GitHub
+data/
+models/
+*.parquet
+*.cbm
+
+# Environment
+.venv/
+__pycache__/
+.pytest_cache/
+pip_install.log
+*.log
+
+# Credentials: never commit (Google Cloud service-account keys, local secrets)
+*.json
+!results/**/*.json
+.env
+.streamlit/secrets.toml
+
+# Evidently HTML reports are several MB each: keep only the chosen ones in figures/
+results/*.html
+
+# Personal files, never on GitHub (the launcher contains an email address)
+LANCER_BIGQUERY.cmd
+PLAN_accidents_monitoring.md
+/bigquery_tables.png

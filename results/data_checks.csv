@@ -1,0 +1,4 @@
+check,expected,observed,ok
+people,871115.0,871115.0,True
+accidents,382721.0,382721.0,True
+ksi_rate_pct,18.1,18.1,True

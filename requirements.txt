@@ -1,0 +1,20 @@
+# Python 3.12. Full pipeline (data, model, monitoring, BigQuery).
+# Install with: pip install -r requirements.txt
+# First block: same versions as the team project (github.com/Sharankohli/road-accident-severity).
+numpy==2.0.2
+pandas==2.3.3
+pyarrow==19.0.0
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+catboost==1.2.10
+pytest==9.2.0
+
+# Monitoring and storage
+evidently==0.7.23
+google-cloud-bigquery==3.47.2
+db-dtypes==1.9.0
+
+# Application (also listed in app/requirements.txt)
+streamlit==1.69.0
+plotly==5.24.1

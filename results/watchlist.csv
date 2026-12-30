@@ -1,0 +1,9 @@
+batch_month,measured_month,check,metric,segment,since_month,values,band,direction
+2024-10,2024-08,performance,roc_auc,Pedestrian,2024-06,0.737 / 0.737 / 0.721,0.763 - 0.812,low
+2024-11,2024-09,performance,roc_auc,Pedestrian,2024-07,0.737 / 0.721 / 0.759,0.763 - 0.812,low
+2025-05,2025-03,performance,precision,Car,2025-01,0.351 / 0.354 / 0.358,0.358 - 0.399,low
+2025-06,2025-04,performance,roc_auc,Pedestrian,2025-02,0.751 / 0.760 / 0.751,0.763 - 0.812,low
+2025-07,2025-05,performance,roc_auc,Pedestrian,2025-03,0.760 / 0.751 / 0.758,0.763 - 0.812,low
+2025-08,2025-06,performance,roc_auc,Pedestrian,2025-04,0.751 / 0.758 / 0.735,0.763 - 0.812,low
+2025-09,2025-07,performance,roc_auc,Pedestrian,2025-05,0.758 / 0.735 / 0.763,0.763 - 0.812,low
+2025-10,2025-08,performance,pr_auc,Car,2025-06,0.545 / 0.532 / 0.542,0.556 - 0.602,low

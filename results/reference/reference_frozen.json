@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-12-27T17:26:05+00:00",
+  "reference_year": 2023,
+  "years_read": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "model_version": "catboost-v1",
+  "model_sha256": "2f363669e66e54781943465aa75981bff6264a81c436b67c1d2c9dbb3f526832",
+  "threshold": 0.41831961745996177,
+  "limits_sha256": "c939fb0115438cd42aa9dc4199de326cd564499c7aa616f7e862fe5ea0108410"
+}

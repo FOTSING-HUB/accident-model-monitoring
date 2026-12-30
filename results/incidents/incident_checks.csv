@@ -1,0 +1,5 @@
+check,metric,segment,value,lower,upper,red_limit,status,reason,simulated,incident
+quality,unseen_share,mois,1,,0.01,0.05,red,values never seen in 2019-2022,True,format_change
+performance,precision,Car,0.401947,0.358278,0.399371,0.348005,orange,"2023 mean 0.3788, sd 0.0103; 5724 people, 703 KSI",True,format_change
+quality,missing_share,vma,0.313559,,0.0427395,0.12274,red,2023 max 0.023,True,vma_missing
+performance,precision,Car,0.4015,0.358278,0.399371,0.348005,orange,"2023 mean 0.3788, sd 0.0103; 5724 people, 703 KSI",True,vma_missing

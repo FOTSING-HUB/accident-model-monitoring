@@ -1,0 +1,5 @@
+simulated,incident,month_copied,people,expected,quality_status,quality_signals,drift_status,drift_signals,performance_status,performance_signals,detected_before_outcomes,pr_auc,pr_auc_change,recall,recall_change,flagged_share,ksi_rate,unseen_mois,missing_vma,psi_vma,psi_road_user,psi_score,road_user_motorcycle_share
+True,none (healthy month),2024-03,10030,nothing,green,,green,,green,,False,0.635992,0,0.873469,0,0.363908,0.170987,0,0.0139581,0.0356569,0.00310166,0.00480344,0.107876
+True,format_change,2024-03,10030,quality red,red,unseen_share:mois=1.000 (red),green,,orange,precision:Car=0.402 (orange),True,0.63151,-0.00448244,0.863557,-0.00991254,0.358524,0.170987,1,0.0139581,0.0356569,0.00310166,0.00505676,0.107876
+True,vma_missing,2024-03,10030,quality and drift,red,missing_share:vma=0.314 (red),green,,orange,precision:Car=0.401 (orange),True,0.63153,-0.0044619,0.865306,-0.00816327,0.358923,0.170987,0,0.313559,0.0397031,0.00310166,0.00467186,0.107876
+True,more_motorbikes,2024-03,11112,drift of road_user,green,,green,,green,,False,0.657088,0.0210955,0.885851,0.0123819,0.394888,0.187635,0,0.0139489,0.0319996,0.0638519,0.0153924,0.194744

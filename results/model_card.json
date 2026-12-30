@@ -1,0 +1,32 @@
+{
+  "model_version": "catboost-v1",
+  "created_utc": "2026-12-27T17:25:27+00:00",
+  "task": "probability-like score that a person in a road accident is killed or hospitalised > 24 h (KSI); ranks situations, does not judge a person",
+  "training_period": "2019-2022",
+  "training_people": 493881,
+  "training_accidents": 218404,
+  "training_ksi_rate": 0.18027217082657562,
+  "settings": {
+    "iterations": 500,
+    "depth": 8,
+    "learning_rate": 0.1,
+    "l2_leaf_reg": 5,
+    "boosting_type": "Plain",
+    "auto_class_weights": "Balanced",
+    "random_seed": 42
+  },
+  "settings_source": "team project, final model depth8_fast",
+  "threshold": 0.41831961745996177,
+  "threshold_rule": "max F2 on 20% held-out accidents of the training years (99,016 people), then refit on 100%",
+  "score_note": "balanced class weights: the score is not a calibrated probability; do not compare the mean score with the real KSI rate",
+  "model_file": "catboost_v1.cbm",
+  "model_sha256": "2f363669e66e54781943465aa75981bff6264a81c436b67c1d2c9dbb3f526832",
+  "python": "3.12.10",
+  "libraries": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "pyarrow": "19.0.0"
+  }
+}
