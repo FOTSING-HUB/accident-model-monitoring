@@ -8,7 +8,7 @@ in production, and checks the data, the drift and the performance of each month.
 
 ![Overview page of the app](figures/app_overview.png)
 
-App link: *not deployed yet*. To run it locally, see [Commands](#commands).
+**Live app:** https://road-accident-monitoring.streamlit.app (it may need a minute to wake up). To run it locally, see [Commands](#commands).
 
 ## Results
 
